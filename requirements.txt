@@ -1,0 +1,4 @@
+pandas==2.2.3
+mysql-connector-python==9.2.0
+python-dotenv==1.0.1
+Faker==36.1.1

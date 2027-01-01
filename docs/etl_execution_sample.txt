@@ -1,0 +1,20 @@
+2027-01-01 23:19:06,526 | INFO | __main__ | ============================================================
+2027-01-01 23:19:06,526 | INFO | __main__ | NOVAMART ETL PIPELINE STARTED
+2027-01-01 23:19:06,526 | INFO | __main__ | ============================================================
+2027-01-01 23:19:06,612 | INFO | src.db_manager | Database connection pools initialized.
+2027-01-01 23:19:06,612 | INFO | src.base_etl | Starting CustomerETL
+2027-01-01 23:19:06,629 | INFO | src.dimension_etl | Customer duplicate records merged: 7
+2027-01-01 23:19:06,778 | INFO | src.base_etl | CustomerETL completed | Extracted: 257 | Cleaned: 250 | Loaded: 0 | Errors: 0 | Runtime: 0.166 seconds
+2027-01-01 23:19:06,778 | INFO | src.base_etl | Starting ProductETL
+2027-01-01 23:19:06,790 | INFO | src.base_etl | ProductETL completed | Extracted: 80 | Cleaned: 80 | Loaded: 80 | Errors: 0 | Runtime: 0.012 seconds
+2027-01-01 23:19:06,791 | INFO | src.base_etl | Starting StoreETL
+2027-01-01 23:19:06,801 | INFO | src.dimension_etl | Store records loaded: 12
+2027-01-01 23:19:06,801 | INFO | src.base_etl | StoreETL completed | Extracted: 12 | Cleaned: 12 | Loaded: 12 | Errors: 0 | Runtime: 0.011 seconds
+2027-01-01 23:19:06,801 | INFO | src.base_etl | Starting SalesETL
+2027-01-01 23:19:06,841 | INFO | src.fact_etl | Negative discounts corrected: 46
+2027-01-01 23:19:06,984 | INFO | src.base_etl | SalesETL completed | Extracted: 2062 | Cleaned: 2062 | Loaded: 2062 | Errors: 0 | Runtime: 0.182 seconds
+2027-01-01 23:19:06,984 | INFO | __main__ | ============================================================
+2027-01-01 23:19:06,984 | INFO | __main__ | NOVAMART ETL PIPELINE COMPLETED
+2027-01-01 23:19:06,984 | INFO | __main__ | Total rows loaded across all ETL jobs: 2154
+2027-01-01 23:19:06,984 | INFO | __main__ | ============================================================
+2027-01-01 23:19:06,984 | INFO | src.db_manager | Database manager operations completed.
